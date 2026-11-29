@@ -1,0 +1,8 @@
+README.md
+
+{{ if eq .profile "work" }}
+# Employer device: local SSH setup (keys, host config) stays untouched
+.ssh/config
+.ssh/id_ed25519_personal
+.ssh/id_ed25519_personal.pub
+{{ end }}
