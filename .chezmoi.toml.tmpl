@@ -1,5 +1,5 @@
 {{- $work := promptBool "Work machine (exclude personal SSH keys/config)" false -}}
-{{- $database := promptString "KeePassXC database" "/home/jens/Sync/keepass/passwd.kdbx" -}}
+{{- $database := promptString "KeePassXC database" "/home/jens/Documents/passwd.kdbx" -}}
 [keepassxc]
     database = {{ $database | quote }}
     mode = "cache-password"

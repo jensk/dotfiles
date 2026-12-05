@@ -21,7 +21,7 @@ Host entries for other machines are not managed here; they live in
 ## Bootstrap
 
 Requirements: `chezmoi`, `keepassxc-cli`, and the KeePassXC database on disk
-(e.g. `~/Sync/keepass/passwd.kdbx`).
+(e.g. `~/Documents/passwd.kdbx`).
 
 ```sh
 chezmoi init --apply git@github.com:jensk/dotfiles.git
