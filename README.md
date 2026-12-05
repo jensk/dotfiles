@@ -8,15 +8,15 @@ database.
 
 | Source | Target |
 | --- | --- |
-| `private_dot_ssh/config.tmpl` | `~/.ssh/config` (github.com, noti) |
+| `private_dot_ssh/config` | `~/.ssh/config` (`Include ssh_config.d/*.conf` only) |
 | `private_dot_ssh/private_id_ed25519_personal.tmpl` | `~/.ssh/id_ed25519_personal` (0600) |
 | `private_dot_ssh/id_ed25519_personal.pub.tmpl` | `~/.ssh/id_ed25519_personal.pub` |
 
 The key templates read the KeePassXC entry `ssh/id_ed25519_personal`, attributes
 `private-key` and `public-key`.
 
-Host entries for other machines are not managed here; they live in
-`~/.ssh/ssh_config.d/`, included from `~/.ssh/config`.
+Host entries are not managed here; they live in `~/.ssh/ssh_config.d/`,
+included from `~/.ssh/config`.
 
 ## Bootstrap
 

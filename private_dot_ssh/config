@@ -1,13 +1,1 @@
 Include ssh_config.d/*.conf
-
-Host github.com
-    Hostname github.com
-    Port 22
-    User git
-
-Host noti
-    HostName 192.168.178.91
-    User jens
-    Port 22
-    IdentityFile ~/.ssh/id_ed25519_personal
-    IdentitiesOnly yes
